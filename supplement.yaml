@@ -1,0 +1,33 @@
+# YAMLから取れない情報を書くファイル。空欄は仕様書で「（要記入）」になります。
+document:
+  title: ""                # 空欄なら「<アプリ名> 仕様書」
+  version: "0.1"
+  created: "2026-12-01"
+  author: ""
+
+history:
+  - {version: "0.1", date: "2026-12-01", content: "app.yamlから初版を生成", author: ""}
+
+business:
+  purpose: ""              # 目的
+  users: ""                # 利用者
+  operation: ""            # 運用方法
+  design_reason: ""        # 設計理由
+
+# ナレッジID: 名称と内容
+datasets:
+  # システムA（勤怠）で使用
+  "DOBUeHksEt2md6EAEBaLSLo1WiWFIouVdZ2jMzVvsVQ/8EEi8U7AX5+xXZVRq7Bu": {name: "", description: ""}
+  "1UDM9OsMXq6ruHpuhlwCMBsnIExk3CZLMHYsmrA+KuX6L/Ej90AfT0fnGmYVgv+P": {name: "", description: ""}
+  # システムB（経費）で使用
+  "IWAzTEApajbkQg9VCKsYvxjeos+i/nWgvRdrx1CzzYQiXlBVZFvS0iIiUf//4Esf": {name: "", description: ""}
+  "FfwYpIkkUJB4CHbdv2W+HccPsxONbQKcNhCgRMyrpc2DAMoh67SS5BC8VinlZ+v7": {name: "", description: ""}
+  # システムC（ヘルプデスク）で使用
+  "gYSqllBZ2T+PNQ/T11bDaZXM+k6sDF6r5+k99W2XQoBSFKFNUJI5D0+FzDs+abhb": {name: "", description: ""}
+  "jqhuYCnZAujWtnx/BdtzlEDZc7qLJvXRFim5cbeL0rKm8Iz7tMorN13FkIHXxVJp": {name: "", description: ""}
+
+# ノードID: ノード一覧の備考
+node_notes: {}
+
+# 手動で追加する確認事項（level, target, fact, question）
+findings: []
